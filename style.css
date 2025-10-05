@@ -1,0 +1,69 @@
+:root{
+  --bg:#f2f2f2;
+  --brand:#df9fd1;   
+  --panel:#df9fd1;   
+  --ink:#333;
+}
+
+
+
+html,body{height:100%}
+body{
+  margin:0; min-height:100vh;
+  display:flex; flex-direction:column;
+  background:var(--bg); color:var(--ink);
+  font-family:Arial, sans-serif;
+}
+main{flex:1}
+
+/* Navbar */
+.topbar{background:var(--brand)}
+.navbar .nav-link{color:#fafafa}
+.navbar .nav-link.active,.navbar .nav-link:hover{color:#fff}
+
+
+.hero{
+  display:flex; flex-wrap:wrap; gap:20px; justify-content:center;
+}
+.hero__item{
+  flex:1 1 30%;
+  background:var(--panel); color:#fff;
+  border-radius:8px; padding:36px 0;
+  text-align:center; font-size:22px;
+}
+
+/*Tablet*/
+@media (max-width: 992px){
+  .hero__item{flex:1 1 45%}
+  .hero__item:nth-child(3){flex-basis:100%}
+}
+/* Mobile*/
+@media (max-width: 576px){
+  .hero__item{flex-basis:100%}
+}
+
+/* Card */
+.card{
+  border:0; border-radius:8px;
+  box-shadow:0 2px 6px #df9fd1(0,0,0,.12);
+}
+
+
+h1{font-size:28px; font-weight:700}
+p{font-size:16px}
+@media (max-width:768px){ h1{font-size:24px} p{font-size:14px} }
+@media (max-width:480px){ h1{font-size:20px} p{font-size:12px} }
+
+
+footer{
+  background:var(--brand); color:#fff;
+  text-align:center; padding:10px; margin-top:auto;
+}
+
+
+
+@media (max-width:575px){
+  .topbar .container-fluid{flex-direction:column; align-items:center}
+  .navbar-brand{margin:6px 0}
+  .navbar-toggler{margin-bottom:6px}
+}
